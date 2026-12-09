@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Broken access control in a tool"
-description: "Demonstrate missing account-level authorization in an MCP email-update operation."
+title: "Broken Access Control in an MCP Server Tool"
+description: "PortSwigger lab walkthrough on missing account-level authorization in an MCP email-update tool and how to verify the access-control flaw."
 permalink: /
 ---
 

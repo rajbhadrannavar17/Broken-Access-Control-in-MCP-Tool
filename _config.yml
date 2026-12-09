@@ -1,6 +1,6 @@
 title: "PortSwigger Lab Notes"
-description: "Demonstrate missing account-level authorization in an MCP email-update operation."
+description: "PortSwigger lab walkthrough on missing account-level authorization in an MCP email-update tool and how to verify the access-control flaw."
 url: "https://rajbhadrannavar17.github.io"
-baseurl: "/broken-access-control-in-mcp-tool"
+baseurl: "/Broken-Access-Control-in-MCP-Tool"
 markdown: kramdown
 permalink: pretty
