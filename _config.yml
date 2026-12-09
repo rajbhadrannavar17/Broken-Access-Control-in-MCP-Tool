@@ -1,4 +1,4 @@
-title: "Broken access control in a tool"
+title: "PortSwigger Lab Notes"
 description: "Demonstrate missing account-level authorization in an MCP email-update operation."
 url: "https://rajbhadrannavar17.github.io"
 baseurl: "/broken-access-control-in-mcp-tool"
